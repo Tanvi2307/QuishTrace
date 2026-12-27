@@ -1,0 +1,47 @@
+From: events@campus-events.test
+To: u044@corp.test
+Subject: Your event ticket
+Date: Mon, 23 Nov 2026 03:25:58 +0000
+Message-ID: <m020@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6204763780892639660=="
+
+--===============6204763780892639660==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your workshop seat is confirmed. Scan the QR code at the desk to check in.
+
+--===============6204763780892639660==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============5546449401514198004=="
+
+--===============5546449401514198004==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>Your workshop seat is confirmed. Scan the QR code at the desk =
+to check in.</p><img src=3D"cid:qr1"></body></html>
+
+--===============5546449401514198004==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAABq0lEQVR4nO1ZQY4DIQyzV/P/L3sP
+cWCoeuihmqRS6KEFWaplBeMAhQ/G3yegQQ1qUIN6FHUBAOO3QACCv9ZqX/ZFekFAqgQwNNNebcu+
+Sq/UKCYiwK1cCa8fQYVSIsRWvNqgrmOWYexUqy/7Mr0sFEWAsHUt+dqyr9Iry0m8fbCLrCv7Ir12
+T5RHoo7VtuyfR8U5GH6VyYuAbmslvLqinBtWXVkwG74M6Mq+7nyMcpKLTC47uMC6sq/yL5+K4fCr
+5ASGcG3Zl/kXYJv3nlQujX+9QYmgpREUAZ8gKU3/+A4VxSRX1nIypYq92T+Jin133k3YygQK41/n
+sE8pQ6orLPuj8a+XEfeF2lErkuqy/clf58j7L3kDap+Nt4DflX1hXo0sEVsx1OPWriv7QpToFohI
+9Uhw8sQ50tlj4khP3eL++Nd9HO9DfiDy1dduH9uyr/IvNz9O9jYtrSzWln3d+Yhsh7IlCjtjFa/f
+QBF5R0FBWs8e1bz6oK6XOfN6NWtr8sQ7lCQAWq8cVLxvq5hXO1S+YwO+mnBUpW7l1ZZ9cf565B8H
+NahBDeo7qH/B+LZVlLUpagAAAABJRU5ErkJggg==
+
+--===============5546449401514198004==--
+
+--===============6204763780892639660==--

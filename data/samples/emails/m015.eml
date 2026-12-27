@@ -1,0 +1,30 @@
+From: it-support@corp-secure-alerts.test
+To: u027@corp.test
+Subject: Action required: verify your account to avoid suspension
+Date: Thu, 26 Nov 2026 05:11:41 +0000
+Message-ID: <m015@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2400957791647980640=="
+
+--===============2400957791647980640==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear user, your account will be suspended today. Scan the QR code below with =
+your phone to verify your identity immediately.
+
+--===============2400957791647980640==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAABUklEQVR4nO2Yu27EMAwEd4P8/y9P
+ClKyVF0VmgfJzR2MKdYLvo0+PD+fgEtc4hKHEr+S5PiPJBljljddlBb6kU5IFgozxps+Siv9kCUk
+Y5HR4vSkjdJSP55nBketjp6EZdCoHu/peI/I+MiIwBgZLTHSRWmlH1tACLO86aK00I+nXiAJbxWk
+i9LK+SMqBuEGyoA5sb8EkZ9vyxEcCLKs9lL638Tot0jOxmKhMZqV6WhFIGTHaBr91sCR+WLyx1E4
+Ijqsp6x2UVpIeHz89AHhDJBWSqsII1mWFekS1hy4zyWBJTy22mw3J9aPSeAcSef84RPzxesumx2X
+yB4qdXQhtvsYnl2GQ/vLdh+LPc7kcahSRxdiu4/Ne+HMmjIdTQnsyBMUu0xbpSUEjh03mu2J8bHd
+x5gD2XID6aK00o9t9BiDmCt1dCG2+eNFHZe4xCW+j/gDIyiBGR4/YVkAAAAASUVORK5CYII=
+
+--===============2400957791647980640==--

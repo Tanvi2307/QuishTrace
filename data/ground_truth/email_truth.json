@@ -1,0 +1,242 @@
+[
+  {
+    "email_id": "m001",
+    "scenario_id": "S001",
+    "user_id": "u032",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-verify-u032.test/auth?session=42098",
+    "final_url": "https://login-verify-u032.test/auth?session=42098",
+    "shortened": false,
+    "image_inline": true
+  },
+  {
+    "email_id": "m002",
+    "scenario_id": "S002",
+    "user_id": "u020",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/719176",
+    "final_url": "https://login-portal-u020.test/auth?session=21395",
+    "shortened": true,
+    "image_inline": false
+  },
+  {
+    "email_id": "m003",
+    "scenario_id": "S003",
+    "user_id": "u049",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/688508",
+    "final_url": "https://login-portal-u049.test/auth?session=13478",
+    "shortened": true,
+    "image_inline": true
+  },
+  {
+    "email_id": "m004",
+    "scenario_id": "S004",
+    "user_id": "u060",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/832052",
+    "final_url": "https://login-secure-u060.test/auth?session=30926",
+    "shortened": true,
+    "image_inline": true
+  },
+  {
+    "email_id": "m005",
+    "scenario_id": "S005",
+    "user_id": "u021",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/197251",
+    "final_url": "https://login-verify-u021.test/auth?session=23396",
+    "shortened": true,
+    "image_inline": false
+  },
+  {
+    "email_id": "m006",
+    "scenario_id": "S006",
+    "user_id": "u035",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-secure-u035.test/auth?session=70217",
+    "final_url": "https://login-secure-u035.test/auth?session=70217",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m007",
+    "scenario_id": "S007",
+    "user_id": "u048",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-portal-u048.test/auth?session=57400",
+    "final_url": "https://login-portal-u048.test/auth?session=57400",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m008",
+    "scenario_id": "S008",
+    "user_id": "u013",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-secure-u013.test/auth?session=40512",
+    "final_url": "https://login-secure-u013.test/auth?session=40512",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m009",
+    "scenario_id": "S009",
+    "user_id": "u015",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/472528",
+    "final_url": "https://login-secure-u015.test/auth?session=58520",
+    "shortened": true,
+    "image_inline": false
+  },
+  {
+    "email_id": "m010",
+    "scenario_id": "S010",
+    "user_id": "u038",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-portal-u038.test/auth?session=93227",
+    "final_url": "https://login-portal-u038.test/auth?session=93227",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m011",
+    "scenario_id": "S011",
+    "user_id": "u011",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/330283",
+    "final_url": "https://login-portal-u011.test/auth?session=83000",
+    "shortened": true,
+    "image_inline": true
+  },
+  {
+    "email_id": "m012",
+    "scenario_id": "S012",
+    "user_id": "u003",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-verify-u003.test/auth?session=45093",
+    "final_url": "https://login-verify-u003.test/auth?session=45093",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m013",
+    "scenario_id": "S013",
+    "user_id": "u045",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-portal-u045.test/auth?session=75435",
+    "final_url": "https://login-portal-u045.test/auth?session=75435",
+    "shortened": false,
+    "image_inline": true
+  },
+  {
+    "email_id": "m014",
+    "scenario_id": "S014",
+    "user_id": "u023",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/375504",
+    "final_url": "https://login-portal-u023.test/auth?session=80644",
+    "shortened": true,
+    "image_inline": true
+  },
+  {
+    "email_id": "m015",
+    "scenario_id": "S015",
+    "user_id": "u027",
+    "kind": "phishing_qr",
+    "qr_url": "https://sho.rt.test/195325",
+    "final_url": "https://login-portal-u027.test/auth?session=74686",
+    "shortened": true,
+    "image_inline": false
+  },
+  {
+    "email_id": "m016",
+    "scenario_id": "S016",
+    "user_id": "u030",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-verify-u030.test/auth?session=88172",
+    "final_url": "https://login-verify-u030.test/auth?session=88172",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m017",
+    "scenario_id": "S017",
+    "user_id": "u054",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-verify-u054.test/auth?session=82512",
+    "final_url": "https://login-verify-u054.test/auth?session=82512",
+    "shortened": false,
+    "image_inline": true
+  },
+  {
+    "email_id": "m018",
+    "scenario_id": "S018",
+    "user_id": "u056",
+    "kind": "phishing_qr",
+    "qr_url": "https://login-portal-u056.test/auth?session=54587",
+    "final_url": "https://login-portal-u056.test/auth?session=54587",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m019",
+    "scenario_id": "S019",
+    "user_id": "u026",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/1053",
+    "final_url": "https://tickets.events-example.test/e/1053",
+    "shortened": false,
+    "image_inline": true
+  },
+  {
+    "email_id": "m020",
+    "scenario_id": "S020",
+    "user_id": "u044",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/9201",
+    "final_url": "https://tickets.events-example.test/e/9201",
+    "shortened": false,
+    "image_inline": true
+  },
+  {
+    "email_id": "m021",
+    "scenario_id": "S021",
+    "user_id": "u041",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/5889",
+    "final_url": "https://tickets.events-example.test/e/5889",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m022",
+    "scenario_id": "S022",
+    "user_id": "u029",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/3504",
+    "final_url": "https://tickets.events-example.test/e/3504",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m023",
+    "scenario_id": "S023",
+    "user_id": "u010",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/9689",
+    "final_url": "https://tickets.events-example.test/e/9689",
+    "shortened": false,
+    "image_inline": false
+  },
+  {
+    "email_id": "m024",
+    "scenario_id": "S024",
+    "user_id": "u051",
+    "kind": "benign_qr",
+    "qr_url": "https://tickets.events-example.test/e/1319",
+    "final_url": "https://tickets.events-example.test/e/1319",
+    "shortened": false,
+    "image_inline": true
+  }
+]

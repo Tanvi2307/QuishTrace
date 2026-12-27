@@ -1,0 +1,34 @@
+From: it-support@corp-secure-alerts.test
+To: u056@corp.test
+Subject: New MFA policy: re-authenticate within 24 hours
+Date: Mon, 16 Nov 2026 05:21:51 +0000
+Message-ID: <m018@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4935244056446960386=="
+
+--===============4935244056446960386==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your mailbox is almost full. Scan the attached QR code to upgrade your storag=
+e now, otherwise incoming mail will be rejected.
+
+--===============4935244056446960386==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACGUlEQVR4nO2a226EMAxEZ6r+/y9P
+H2YcoA8VVKIk1OyqXciR7ER2fCEUTl4fZ8Emm2yyyX9BfgIA/VuE6H/wY9XITdLfR34C8HphLKMI
+QqA4Rm6S/j7S64msHCGKsUztR57Wc0mSABSfV/n6n0l/JUkSiq3yR/IO6euT8fdk9Y5IFCCK2o08
+recqpNdzs0QxHwCgdiOrzOhZkvt6c8QeAru86T7p7yOp/GFSz+Scu2gkQ6vMaAJSBEUJUG2k+Uqq
+vHQCPRcgY58c9ugknk7na/B5PdciKSo26UUUCELkFuBn0HMRUqJ2O6aS1wNyPtr15jWSCe22UnoZ
+U8X3/nmJZMp2cNilvZ+o9L73z8ukSEGO7mTq+Mqcuh9y3T59la1uD2yqbZ+nyZHPH9qdoxGq7W6V
+GU1Aerd0MCIdnciq3xP4J9BzFdL7pKgYaGK60Pnnr0hnRUwS79uKRTHXKfRchbRri9VsSt7pxl0Z
+7QR6rkK6WOdwc/v5sNlp9FyA3JskUGsaZ6941PZ5moQkIY06pReCLQr5pyStMqM57DM3VL3lRArN
+atstM6NnycP5EKehGC6O6oPeJf195PF8CKslUmEo4anfd5y9DudDWNW7xgOA6nrz8nr6kjuhXkiN
+QH+f9NeTwtYG/famcyo9pyWP50Pi2z4lMtqg90l/H3k4H5JsSRgvjZAQf5P095GH/PPPpTfZZJNN
+rkt+AXKL93zkwV4/AAAAAElFTkSuQmCC
+
+--===============4935244056446960386==--

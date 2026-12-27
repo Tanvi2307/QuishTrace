@@ -1,0 +1,51 @@
+From: it-support@corp-secure-alerts.test
+To: u054@corp.test
+Subject: Action required: verify your account to avoid suspension
+Date: Tue, 10 Nov 2026 04:29:27 +0000
+Message-ID: <m017@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8857748540060488446=="
+
+--===============8857748540060488446==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+IT Security: all employees must re-authenticate. Scan the QR code to continue=
+. This request expires in 24 hours.
+
+--===============8857748540060488446==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============3531540931648632617=="
+
+--===============3531540931648632617==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>IT Security: all employees must re-authenticate. Scan the QR c=
+ode to continue. This request expires in 24 hours.</p><img src=3D"cid:qr1"></=
+body></html>
+
+--===============3531540931648632617==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACDUlEQVR4nO2a227DQAhEz1T9/1+e
+PnBZ9y2O1Hq3xYqSOB7JgIAZcGRePD5eBQ5ykIMc5L9AfgIovhuQkWWEEb5cOcWjDeKJAQTCYIEs
+2VpXnrbzFGTEk4icyOzMMLqvPG7nKcjP76cCqtx/4e5/HWkwQthC1Vd/6+5/AZn5mdkokJOXMkU7
+T0/xaId4ViJaFiDLspAvKXqKRxvEs3NQdWYFEV266CkePYtUFTfB8A7hGX2U/v1xO89CyslEFwGf
+Qsmg0Z8vI+X8WEoJwHVhEdMpHm0QT5FBi/LOcl8VP/G8h3R1zaQibMklnbyNnQcgi4+iwFVz5rXw
+mX3I3fwEyZIMNRepxJKn3t/S81qrpCj7Evejl95CWsp9Xc6dQliyZ193Vy+pV51B9kntrUinf76B
+FEJS8lEQVL3vZOfWyNaf+VmpupQoE8/b+xDleFmV3uR06QOneLRDfrpXdK3re0gq0CkebZCfvfG0
+Sh71omnm91vIen4Uo/qaliKUay3ytJ2nILvegWSlrvWETP+8v6/rk2il9PouO8Hjdh6FVBw4XyE5
+k/Ur5hvYeQCy6p3qm5DaKeeiHuhP8WgLpOKZhkglamE7fp7++Qa/19FydE3wP3j3f4BU/dvGBkv5
+bTs790baJso8HiXV7i4fxG9j5/bIb/8PSZEUsSzJVDR1ikcb8Ptjdx/kIAc5yHORXwm69J1oCgDK
+AAAAAElFTkSuQmCC
+
+--===============3531540931648632617==--
+
+--===============8857748540060488446==--

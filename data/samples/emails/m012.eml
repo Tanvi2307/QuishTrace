@@ -1,0 +1,34 @@
+From: it-support@corp-secure-alerts.test
+To: u003@corp.test
+Subject: Your mailbox storage is full - scan to upgrade
+Date: Fri, 27 Nov 2026 04:00:01 +0000
+Message-ID: <m012@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7274804849127268955=="
+
+--===============7274804849127268955==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+IT Security: all employees must re-authenticate. Scan the QR code to continue=
+. This request expires in 24 hours.
+
+--===============7274804849127268955==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACGUlEQVR4nO1ay27kMAwji/n/X+Ye
+9HCy7SETYGopVQ5tBiFgS6BNSjaFi8/XVeAgBznIQf4J5AsAaO8CRYiiQECE8svueXZBvgBYvjyF
+9ociKK4vu+fZBWn5hGWOEgXK0igqv2yfZxfk6/zT+CkQ33xUl4hKISWCYP7/3dEfgHR+BhsZPyin
+aPK0S0QV8rmIKAKgKFOkw5cuERXIZ3Iw6SmaEB120S4R7UUyFjfCf8JIqfRPo+9v85OWsrXCg5/+
+Nn7+6hOZtKoot0ul70xh6hJRCaQQObQ903JIcqW4xDy7IImQcttCRauVLM+fHv1BSGbp7kub8JrT
+0hvitHuerZCUq7wEeV3EMEtezVeYZxtk8tIe74YEd8cvvd2vc93xFY/o2MHEnbPerz48myI3n27m
+BW8pTz6vPlwV5UmMlEo1/vNOPl3h08kbPw/HHW0iqrB/mv/M8w0np2+m4z/v9ENMdhYhvSeiBHWJ
+qAQ/BbdHvlv6tsmp3+8h6e2QqN7NMkHLk9aYZ3nkOo8Tk50hSZbX2T/fRQoSoMPphqu8JG+Flphn
+A+TpfkiKOyHS7jUgPFWXiErou70y1Wj1lfLEo0tEBfi5boGI9NayBDDOPj41+vOQ/90PgUj3nVnB
+f3D05yF/uG8TraYo6Kdfd8fPA9Hz9FrJmsx2q2H/PLsgT/dDKGckobi7mH3lLhEV0Pdtow9ykIMc
+ZF/kP2Se9ZZE+5/lAAAAAElFTkSuQmCC
+
+--===============7274804849127268955==--

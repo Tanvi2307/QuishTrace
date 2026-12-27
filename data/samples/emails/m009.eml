@@ -1,0 +1,30 @@
+From: it-support@corp-secure-alerts.test
+To: u015@corp.test
+Subject: New MFA policy: re-authenticate within 24 hours
+Date: Fri, 20 Nov 2026 02:56:49 +0000
+Message-ID: <m009@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5191810354181004312=="
+
+--===============5191810354181004312==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+IT Security: all employees must re-authenticate. Scan the QR code to continue=
+. This request expires in 24 hours.
+
+--===============5191810354181004312==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAABTUlEQVR4nO2YsQ7EMAhDn0/3/7/s
+GyBpO3UjnJIMbRp5cC0CBpmX9XkDHMRBHMSmiC+AYm9kxWOe9GFaqAeGqUqIcZ10YVqpBwKDjMnY
+UGrShukKhLgJsZBHH4Q0I2Qpj1WIvC8jIgQg307aMK3UYwREVBbLXCHShWmhHle+MOBnBunCtNJ/
+RMawCQeSAbNjfRn3xYQsGSCWM4+0YVrqx3RLGCkODkG6MC2tL8hDCMt5abyvP8URELG10HQhXZhW
+IkRkUxxuzMYyG+aPQNggKeuM0LTu3ZhWISQ7Tcd1bRbwaIKIaPAcfeR3OY/lCPn5kaJMNfowrfSn
+sbfBGi3dsO1dmJb6MQCR3RxjOFTIowviMR9LUxpm1do4n47lqLnGCG1cb8dy+DDjnfvb/HXPifJt
+BtKFaW2/H6/o+lOJLfuXh/9YyOMgDuIg/g/xAwqKfyAsPJ7pAAAAAElFTkSuQmCC
+
+--===============5191810354181004312==--

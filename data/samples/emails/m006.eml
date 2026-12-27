@@ -1,0 +1,34 @@
+From: it-support@corp-secure-alerts.test
+To: u035@corp.test
+Subject: Payroll update: confirm your details
+Date: Tue, 17 Nov 2026 08:03:02 +0000
+Message-ID: <m006@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4974129573752202415=="
+
+--===============4974129573752202415==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear user, your account will be suspended today. Scan the QR code below with =
+your phone to verify your identity immediately.
+
+--===============4974129573752202415==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACF0lEQVR4nO1a0Y7DMAizT/v/X/Y9
+GJL05bRO6hp6TJraLZZCEMSGhMKbn593gY1sZCMb+S+QLwCg3wUKFEWBgAiNkbvtrIJ8AbC/wPiK
+CK9yGSmzoh38CXuOEAAqflBj5HY7ayJFOMlJSX8hr5j9iUgKBCERzH31e7PXR0a+H2LRSe/knyNV
+VrSDP2cgippsZJ6/cPbnIblGJpHBOV6vnf15SGZyw/qTQDrTEhTN7x/ku+KREl5MoWTKv93OKsjU
+mADWikjhxIWYqqxoB6SE0JsRlfYqyensHewsghRHOQSJgBTVvDBoaQM7CyAj3zXzProimInf/ZDz
+SIF02kddNApOoffP0/URgoLM6MHrJie2Xjq9f8L7p8Clbed9IP7dws4CSPeT3fIEJcoBynyo+f0D
+fpd53ZFozwpJ8r1/nkQyVLvmlul2XevPs0gOFT/0kayXEH5t/flBP8Q0Tnfrgosy2wNUZUUb8BGQ
+xC4nfpxugl2/n0TO87hUTTAhERZQ3Z8/hcz4tAcVKR7HxqucL7OiDZBm9hTuKeaj6RR+3cHOAsjD
+/RBfYRhtZS50dbedVZCLw7j0kudJxzjxqLKiDeJzuQUikMqeEvPs46rZH4/M/hIBksJySWQrO4sg
+oyqythcgUgin7mTnvsjD/ZA8j1M61aqp+59n/RkEP47fCVF0z85F6N12VkEe7od8ffZGNrKRjayL
+/AULAfGWWDkgSwAAAABJRU5ErkJggg==
+
+--===============4974129573752202415==--

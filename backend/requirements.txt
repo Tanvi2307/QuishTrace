@@ -1,0 +1,7 @@
+# scripts/generate_logs.py uses only the Python standard library.
+# Add backend/ML dependencies here as you introduce them, and pin versions
+# after confirming them in the current docs.
+numpy
+opencv-python        # QR decoding (tested in my sandbox with the headless build, OpenCV 5.0.0)
+qrcode               # only for scripts/make_fixtures.py (builds test QR images)
+pillow               # needed by qrcode

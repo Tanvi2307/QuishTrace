@@ -1,0 +1,34 @@
+From: it-support@corp-secure-alerts.test
+To: u013@corp.test
+Subject: Payroll update: confirm your details
+Date: Tue, 17 Nov 2026 07:28:23 +0000
+Message-ID: <m008@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0562259997134536588=="
+
+--===============0562259997134536588==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your mailbox is almost full. Scan the attached QR code to upgrade your storag=
+e now, otherwise incoming mail will be rejected.
+
+--===============0562259997134536588==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACE0lEQVR4nO2ay5LdMAhEu1Pz/798
+sgBkOyv7TiUWE+7C149TZUxJ0CAZ3fz9ugsOOeSQQ/4X5JckOc6RJGOMLGFxetLlizbwZ3pSsoSw
+ZCzj48nbdnYhw5/hyPIi4UbMevK6nV1JFOPT/Cmk9rKzB2mELAssV1z9V2//CWTO9xyMMcVRTH1O
+T962swsZ/jwNRFM53oo8/xff/vNIn8OkKweFH68RtMsXbeBPh86kJFI4MySoJr9/MN+pv1TwuIQS
+lkfPPyZDzNvKAxZILDW6iZ0tSCRsQiYpVbwk20eu2sDOBmTU78iZ2TNuKqNpzvj37exFRtqxBFZo
+ehyKntL1O9jZhEQGnI2Q8J/JinPi52MyO0uO4p3M63Y2l0YvfaI/OUqhqDV9nI1euvs76c9oI2NU
+/eS43sLOXuTqJoHCnaBQnqM/H5FVGeVorDrzGgLGn7fJU3/JudKRo5K6ww52diFzTaO6nXFvZaMc
+vpOPbpO5Hme8MtAamVk1eeb7R3pJqznn4zxy/Pt2diFrvSNGIufJnnXSxM+P+kuZgI6MbhBQft3B
+zgbkZX9ItpVqZ4hXOHjfzi7kZX9I+dXZu8vUNPn9cfwsmXkkIpSd+ul/foMMYR9CyUanXSJb2bkt
++XW5St1Uq50ZSKdf91wvxTE2M9TWsFreHH/eJwVrThNxc/2prgDo8kUb1EevvX3IIYccsi/5G7OP
++4t2kCbCAAAAAElFTkSuQmCC
+
+--===============0562259997134536588==--

@@ -1,0 +1,47 @@
+From: hr-payroll@corp-notice.test
+To: u060@corp.test
+Subject: New MFA policy: re-authenticate within 24 hours
+Date: Thu, 19 Nov 2026 08:36:15 +0000
+Message-ID: <m004@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6697501953472778874=="
+
+--===============6697501953472778874==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your mailbox is almost full. Scan the attached QR code to upgrade your storag=
+e now, otherwise incoming mail will be rejected.
+
+--===============6697501953472778874==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============3814528498746528361=="
+
+--===============3814528498746528361==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>Your mailbox is almost full. Scan the attached QR code to upgr=
+ade your storage now, otherwise incoming mail will be rejected.</p><img src=
+=3D"cid:qr1"></body></html>
+
+--===============3814528498746528361==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAABUUlEQVR4nO2ZwY7DMAhE36z6/788
+ewASt4ftjbCyq6iynHeYIsBjKvPl8/MNOMQhDrEp8QJQrC0DsnDttOmYQryA+N0II8uyrp02HVOI
+iAcZAUUYfO/MUfoAIQt01c9jOsYQQsZ/ET06niOyXioGfv/q0zGFiHhUgTj7qZeSmaK0h9BaHQLw
++94YpZ3+w9lLLXLFFZgpShvjESViCCemWGaeTFHaWS+qYLiSA/b0H9UrLkvqfDJIc5Q2EkLYEnA7
+Mm3p15Nw3F7ygMFG9o75kfUSgVBccet+u2P/uPIjS2U1qOrX8TiR8w8vNiyPGG2ZHx/+NE2ZlxdT
+lLbmB0C6MLDWME1R2nmfu+djOTXM0Gzq18uOVcugLjB9OkYSBinTw2VHRiptIrKV5mh5Rz/2OR+L
+oxfdU9QpShvP2/v/Fy1dRDv20/dZ2HM6DnGIQ/w/4heb73sYxvG39QAAAABJRU5ErkJggg==
+
+--===============3814528498746528361==--
+
+--===============6697501953472778874==--

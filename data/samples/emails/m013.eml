@@ -1,0 +1,51 @@
+From: hr-payroll@corp-notice.test
+To: u045@corp.test
+Subject: Payroll update: confirm your details
+Date: Wed, 11 Nov 2026 06:10:38 +0000
+Message-ID: <m013@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6466552783855107870=="
+
+--===============6466552783855107870==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear user, your account will be suspended today. Scan the QR code below with =
+your phone to verify your identity immediately.
+
+--===============6466552783855107870==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============8470196157021147344=="
+
+--===============8470196157021147344==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>Dear user, your account will be suspended today. Scan the QR c=
+ode below with your phone to verify your identity immediately.</p><img src=3D=
+"cid:qr1"></body></html>
+
+--===============8470196157021147344==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACCElEQVR4nO1a0Y7CMAyzT/z/L/se
+4rQdT1ckWMplICibpaZR0jguFP54/fwV2MhGNrKR/wL5AADGWIQYX4jbyidvmv37kA8A4a9wn0CK
+HnM8ud3OU5DhT6TnHJNcg9SDU1ZUCElRcM4rc/1js38lkiAEefTp2c9HOt+T1YsiIkhFrU+OWVEF
+f45IpPIVv5YYPWVF9yK59psE4FzHwpveN/v3ISl/UASgDMmlGilAp6yoApIAKEmZ+vJbEhymFew8
+Bem2iDkUI1KVD4vYeQ4yShDpaJR9y1nga9h5BDJaIlJOc8JuFMjs4gvYeQBy1PdsMSMi6cQHR5U/
+ZUUF/EmMT5f6zHd4J73dzlOQvEhLWGSlFO96/9zXP5UVCKagBKb+2fG5HZ8aztPcMV3ze//cRXJk
+tuRiDzL79+af+/1RcM5M9OiJnPe9f77Qvw8lyd4LBspIfvb50SaSICHvmikpM4Q7ofv3fT7vcjQ4
+/fxi8899pGtRdJi5kwoS+YS8187yyOyPQk1Kdn/VP3v/fKF/jx/ULEumn2r9c5t/xgUgWNOMTk6P
+F7DzAOTz/0OsL2nooCmSHLOiCv6cKt0g83kbVPeb2/6MK8/iUv9cj4uPWVElZJSjcehxOemsZGdd
+5PX/IT57t1pnWt/1aL/fjPJOhMKklUelfyvYWR954Z8fn72RjWxkI89F/gJaZuiYwI98nQAAAABJ
+RU5ErkJggg==
+
+--===============8470196157021147344==--
+
+--===============6466552783855107870==--

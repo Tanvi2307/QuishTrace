@@ -1,0 +1,34 @@
+From: it-support@corp-secure-alerts.test
+To: u038@corp.test
+Subject: Your mailbox storage is full - scan to upgrade
+Date: Mon, 16 Nov 2026 08:21:07 +0000
+Message-ID: <m010@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3653190188107799020=="
+
+--===============3653190188107799020==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear user, your account will be suspended today. Scan the QR code below with =
+your phone to verify your identity immediately.
+
+--===============3653190188107799020==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACD0lEQVR4nO1ay27DMAwjh/3/L3MH
+SnZS7NAUyCp1StFHGgK2CDki5VB48vh6FjjIQQ5ykP8C+Q0A9G9RBCCAAsA4919tIirAJwSYVTF5
+lP9cV9pEVIFP8MgcAJGQszSutImoBJ8+RMic5vvm0T8PeeKTEABx3z9vHv3zkMGn4nPVICrW+6K0
+S0QV+IylHfkortdh0XeJ6L1IPvhN86dfLnWJqEB+7jyUuSRk7SRQHP15GWm9KUAiab0E6CiYSsyz
+C1LiQW5SWYa4P0vMszwybpIUoTBISysRABQqqk1EBfi0FzKjWdh9ibsydYmoAJ8I0x6W0x5pl6Px
+m1eRlvDhMpU3TZ08UoV5NkE6GyUdhVKaJU49uozM3pIrUqakyczOXYV5tkFmdoK5zAFAgmBBWmSe
+fZAkIVnJM4sSpx69gpQTFMie/LqTSjwh3zvPLkgrI2LJUTCd++rbVZhnJ6TcR6azU8JW9bPer/Y/
+V3HH0qKxNReNkZtG/zxk8ikAIZQUTXqt5vys96eR6d8zI4HdDzk3RLpEVIDPdZKPNBw51fSXrq73
+1Zzfe0aRnoctuS4RFeDz4DedndtyArF73CaiCnyuTQ25pkP+cm1ngXn2RCp0k8IdRS9k/PtrSO8c
+nbp0GL95CXl6PgQIIy9u8ZmEdomoAp/LGimbntwbcbpv9M9DPj4f8rejD3KQgxxkX+QPqdPtlX90
+rtsAAAAASUVORK5CYII=
+
+--===============3653190188107799020==--

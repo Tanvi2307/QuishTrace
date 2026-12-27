@@ -1,0 +1,31 @@
+From: events@campus-events.test
+To: u029@corp.test
+Subject: Cafeteria menu for this week
+Date: Tue, 24 Nov 2026 06:45:19 +0000
+Message-ID: <m022@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2806303545670335125=="
+
+--===============2806303545670335125==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Thanks for registering. Show the QR code below at the entrance.
+
+--===============2806303545670335125==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAABq0lEQVR4nO1ay2oDQQyTSv7/l9WD
+Ze9sSiGHsnbBJim7RhBh/JBnSuED+/oEtKhFLWpRj6JeAMB4FiGKflZ6W3hNRb0ARExAyH8pUOVt
+4TUVFfECHR0IoDK1yjuVfTOKIJ1cGbIRvOaiBIgUMrGm8BqDcj06OhQoIVr/EbOp7LvilcUniqAY
+0/Eqyansm+J11Z6i4fPuHcu+CUW410dKWYeR5RnN/lEUM4sIpfiyjFi9+huK0emdZ1WJgrT6626R
+X0wpL0T7ik/OybHs+/bHiI+qPq3CnGtT2XehlGqLV3ohGv72+58oRaN38yLknQi7P75b6Xs6NNXQ
+CCqH5FT2redflKMlQOeBxVz2TfMxNqB4hwfjJV1beE1F1T6kU5/Wk1ejqez7UARUU1IAKZF5DDad
+/XMo5ubjjuUj/OvwnluPp1HnC4DsWTy+Y9m3zkfPRVmzhqZY/XW39/shJ5eduR9NZd+mV6t5XcqL
+iKuircfTXudLlSJKj3Xx+i8or40ZNq6euNv9fkhMXX+/hpzKviteeZ9dxxLhrH8KmMq+WX898ouL
+WtSiFvU3qG/3bK1jF4vd7QAAAABJRU5ErkJggg==
+
+--===============2806303545670335125==--

@@ -1,0 +1,31 @@
+From: events@campus-events.test
+To: u041@corp.test
+Subject: Workshop registration confirmed
+Date: Tue, 24 Nov 2026 09:09:17 +0000
+Message-ID: <m021@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6361917936501909647=="
+
+--===============6361917936501909647==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your workshop seat is confirmed. Scan the QR code at the desk to check in.
+
+--===============6361917936501909647==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="qr.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAABvElEQVR4nO2awWoDMRBDpZL//+XX
+g8ZeL7Qlh7Cegp1L1ggixFjWzMbojfX1DuigDuqgDupR1EuSnO9IFvXMstuW/Sa9hCRZcqmFZOZu
+X/bbULYVxRT1opy9mVdzFKkxLNyJV1eUK41h/4H65C/+N1T8S1MnWVZZl2aW7cp+l15XNeH5WXa7
+st+k16wjY8YFqaVT6sr+eVTuwbh75Qcscdtry37febxiKsaSR7LwyavrqvpKOaWYLOGZwTbxao4y
+AjkJFSTnUJbnN2f/IKryRGwLD+OiasvHv35FEd+qgG/ZhtM//oBisfvIJmL9uQh6s38eZZlE1NE3
+ZrRjOP51X55DGzy08nCvyhl92T+PEkCOYY4gWppHhAC6st/XbzuxS4n20j30d2W/L38pdyFzbmgM
+Ov71K8rDvRTfsuwRWPuzfwpl1gcpsZU4/TyQXdlv8q/xJoi85ajRl6+hTlf2u/y+QkWVVsUJ0kGe
++lpX3Y++NIOo5trfw6sr6nV7Gp5VlTYn0l3Z79Yr9lUvt2dn1Jf9NhSgMfiqCXVS/2Ze7VDjHwBS
+ooTqLJqlvNqy35y/HvnFgzqogzqoz6C+AYSDuVGADKquAAAAAElFTkSuQmCC
+
+--===============6361917936501909647==--

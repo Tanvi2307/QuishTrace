@@ -1,0 +1,47 @@
+From: events@campus-events.test
+To: u051@corp.test
+Subject: Your event ticket
+Date: Tue, 24 Nov 2026 07:03:02 +0000
+Message-ID: <m024@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4219928795275709751=="
+
+--===============4219928795275709751==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This week's menu is attached as a QR code for the canteen display.
+
+--===============4219928795275709751==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============8826840125636825423=="
+
+--===============8826840125636825423==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>This week's menu is attached as a QR code for the canteen disp=
+lay.</p><img src=3D"cid:qr1"></body></html>
+
+--===============8826840125636825423==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAABsklEQVR4nO2ZyY4DQQhD/Ub5/1/2
+HChqSeaQw6jhUJ1LmliKhVgMYH3x/HwDuqiLuqiLehT1kiTiuyXk8e7N2pZ9kb9kaXrJhOe8rG3Z
+l6EASUR8WRKe1kpezVGMwEKmE68+qNfxll46vdWXfZm/UrVaAo3SNa1t2Vf5a4YTXp9lbcv+eRT7
+PDTVhN9+6Mq+Sn9FvbJFCApShY2U7Mq+KL6QjNNDrPaYcdaVfVk+Ipms74T3tpTsyr4IxZSpkoSj
+S8pi1PzW7B9FzfgyOTI60zMbQF/2VSgsZGHJDoGPAPvOj3+gELIhYswxeMsyI8Bas69AWWBpdxcy
+9q1f58OhUBm1i9Upi3h1RW37rzECGTP0hVK6dmVfNm+zTUDZG70Eflf2Vfk4vDXyMpTXrlm7sq/z
+14ymmIV2KVbCqyvqYz9BFrI5T5bw6oo67kOhKDRWX0Ng1PDqijruQ6ec8EjPEl5dUdkfU1ModL0V
+p6F7H3p7znuHcO5Y10KshFdX1OvTlO1xrgz7sq+bH6PWY6Lq47hvu5hXO9Ta1GutwOJAFLYiXl1R
+h/565B8v6qIu6qL+B/ULcRe4UbrLP1EAAAAASUVORK5CYII=
+
+--===============8826840125636825423==--
+
+--===============4219928795275709751==--

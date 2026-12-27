@@ -1,0 +1,51 @@
+From: it-support@corp-secure-alerts.test
+To: u032@corp.test
+Subject: Your mailbox storage is full - scan to upgrade
+Date: Wed, 25 Nov 2026 08:08:27 +0000
+Message-ID: <m001@fixtures.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1192671859061005481=="
+
+--===============1192671859061005481==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+IT Security: all employees must re-authenticate. Scan the QR code to continue=
+. This request expires in 24 hours.
+
+--===============1192671859061005481==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============6583974990918348456=="
+
+--===============6583974990918348456==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>IT Security: all employees must re-authenticate. Scan the QR c=
+ode to continue. This request expires in 24 hours.</p><img src=3D"cid:qr1"></=
+body></html>
+
+--===============6583974990918348456==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <qr1>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQAAAAAab1qeAAACHUlEQVR4nO2awY7jMAxDHxf9/1/m
+HCTZGeylDbAba0Y5NQ2BSIJsknJk3rz+vAsc5CAHOchfgXwBKH4bGVmWEVh4PXk6zi7IFxD1QmAw
+FshC1n7ydJxdkFHPrKWwjBxltLyePB5nF+Tr250h6ij+0lFdMjoKKYMQtlDtq//t7T8Amf2Z3SiE
+MbGB+vLk6Ti7IKOe1YiWBcnxInj+H7795yFfcOnB4CHACiK67KJdMnoWqVrcpP6spiwJyvD7x0gL
+sJG1BbxWt2r059vIb/2prGO1KlyIqUtGRyBthzlSVC+spqTNVUfE2QOZe2UUzwJbYZSKn86IswFS
+F+sea1vpOaMvi5yejrMVUjYgGa/5h0ospZs/Ic4uyCWXJCUrZZ/CsvIHxNkAWTQenqiWt8opJeXP
+en/32j24xsgl6XPONPvnDf1Z7LNuvSs9+vPePKSKKuQaizD68wYyx8iECDVGthczDR99ut7Z+2fS
+Us1EvEBdMjphvZs4g/O+K7If/34P6X3+hhylxF566pQ4D0eu8808LQppHxtA1Hb8+8f1LGu5ZDyW
+smFVRqlLRgfUs4bILnIXluK7Bkrzd8noBH5PFs/jjlruNaYff3Rj/+QinEKA1kFHfsTUJaMj6nm9
+9vzT1wPjLhmdVM9c38t+etv3NhkdgbTrLHM5zBqDVoceEefxSGyXZHcJp+3a4y/bdpeMDuD3x94+
+yEEOcpB9kV8haAeIXL57/QAAAABJRU5ErkJggg==
+
+--===============6583974990918348456==--
+
+--===============1192671859061005481==--
