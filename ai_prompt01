@@ -1,0 +1,176 @@
+# FZ-1 Project – Development Instructions
+
+We are building **FZ-1**, a security incident detection and investigation platform based on the provided problem statement.
+
+I have already cloned an existing repository where some initial work has been done. Your job is to continue development using that existing codebase.
+
+## 1. Reference Repository – Coding Style
+
+GitHub: https://github.com/bhagyashreepawar1618/FloodGuardAi
+
+Use this repository strictly as a reference for:
+- Coding style and naming conventions.
+- Folder and file organization.
+- Controller, route, service and API structure.
+- Database interaction patterns.
+- Error handling and code readability.
+- How components and backend modules are written.
+
+Do not blindly copy code. Understand the existing project and follow similar coding practices.
+
+**Important:** The cloned FZ-1 repository is the actual project. FloodGuardAi is only a coding-style reference.
+
+## 2. Project Scope – What We Are Building Now
+
+For this development phase, we are responsible ONLY for:
+
+1. Frontend
+2. Backend APIs
+3. Database design and integration
+
+**DO NOT implement, modify, replace, or refactor any AI/ML functionality.**
+
+Do not work on:
+- Phishing URL classification models.
+- QR-code detection or decoding algorithms.
+- Authentication-log anomaly detection models.
+- ML training or evaluation.
+- Precision, recall or false-positive calculations.
+
+The ML team will handle these separately.
+
+However, keep the frontend and backend architecture integration-ready so that ML modules can be connected later through APIs.
+
+## 3. Project Functionality
+
+FZ-1 aims to correlate multiple security signals into a unified security incident.
+
+The intended demonstration flow is:
+
+1. Suspicious email is uploaded.
+2. Email information and available QR-related evidence are displayed.
+3. Suspicious URL information can be displayed when provided by the detection module.
+4. Simulated authentication logs are ingested and displayed.
+5. Related security events are grouped into a unified incident.
+6. An incident timeline shows the sequence of events.
+7. Security analysts can view incident details, supporting evidence and investigation reports.
+8. Recommended actions are displayed for the analyst.
+
+For now, implement only the frontend, backend and database responsibilities for this workflow. Use clearly identified mock/sample detection results wherever the ML module is not available.
+
+Never pretend that mock detection results are actual ML predictions.
+
+## 4. UI Design Reference
+
+Follow the visual direction and design quality of this website:
+
+https://www.godaddy.com/en-in/airo/ai-builder
+
+Use it as a design inspiration, not as a website to copy.
+
+Focus on:
+- Clean, modern and premium UI.
+- Professional product-like layout.
+- Good typography and spacing.
+- Consistent colors and visual hierarchy.
+- Responsive design.
+- Smooth interactions.
+- Well-designed cards, forms, navigation and dashboards.
+
+The application should look like a professional cybersecurity product, not a basic college project.
+
+Keep the dashboard easy to understand for a security analyst. Avoid unnecessary animations, excessive gradients and clutter.
+
+## 5. First Step – Inspect Before Coding
+
+Before making any changes:
+
+1. Explore the complete cloned repository.
+2. Read the existing README and project documentation.
+3. Understand the current frontend, backend and database setup.
+4. Identify completed features and incomplete features.
+5. Understand the existing folder structure and coding patterns.
+6. Identify existing APIs, database models and reusable components.
+7. Check how the current project runs locally.
+8. Identify any existing work that must be preserved.
+
+Do not assume the technology stack. First inspect the actual repository and report the technologies already being used.
+
+## 6. Development Rules
+
+- Continue from the existing implementation.
+- Do not recreate the project from scratch.
+- Do not introduce unnecessary technologies or dependencies.
+- Do not over-engineer the architecture.
+- Avoid unnecessary abstractions and duplicate code.
+- Follow the existing naming conventions.
+- Write clean, readable and maintainable code.
+- Maintain proper frontend-backend integration.
+- Validate API inputs and handle errors properly.
+- Use environment variables for secrets and configuration.
+- Do not break existing working functionality.
+- Do not modify ML-related files or code.
+- Ask before making major architectural changes.
+- Do not make unrelated changes just to improve the codebase.
+
+## 7. README Requirements
+
+Create or update the README.md.
+
+Keep it **short, simple and professional**.
+
+Include only:
+- Project name and short description.
+- Main project features.
+- Tech stack in plain text.
+- Basic installation and run instructions.
+- Environment variable setup, if required.
+
+Do not add:
+- Technology logos or skillicons.
+- Excessive badges.
+- Unnecessary lengthy explanations.
+- Fake statistics or unsupported claims.
+
+## 8. Project Documentation
+
+Create a separate `PROJECT_DOCUMENTATION.md`.
+
+Maintain useful information about:
+- Project architecture.
+- Folder structure.
+- Frontend modules.
+- Backend APIs.
+- Database schema and relationships.
+- Application workflow.
+- Completed and pending features.
+- Future ML integration points.
+- Important development decisions.
+
+Update this document as the project evolves.
+
+## 9. Development Workflow – Very Important
+
+Do not start coding immediately.
+
+First provide me with:
+
+1. Current project structure and technology stack.
+2. Summary of existing completed work.
+3. Missing features based on the FZ-1 requirements.
+4. Proposed frontend, backend and database implementation plan.
+5. Required API endpoints and database models.
+6. Potential integration points for the future ML team.
+7. Any questions or blockers.
+
+Wait for my approval before starting implementation.
+
+After approval, implement features incrementally. Explain what you are changing and why. Test the changes and report what is completed.
+
+## Final Instruction
+
+Treat the existing cloned repository as the source of truth.
+
+Our goal is to build a complete, functional and professionally designed FZ-1 frontend, backend and database while preserving compatibility with the future ML integration.
+
+**Remember: ML development is out of scope for this phase. Do not touch it. First inspect, understand and propose. Do not code until I approve the plan.**
