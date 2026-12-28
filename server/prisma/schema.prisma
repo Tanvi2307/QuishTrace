@@ -1,0 +1,193 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model AnalystUser {
+  id          Int      @id @default(autoincrement())
+  fullname    String
+  username    String   @unique
+  email       String   @unique
+  password    String
+  role        String   @default("ANALYST")
+  accessToken String?  @unique
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model EmailEvidence {
+  id           Int               @id @default(autoincrement())
+  emailCode    String            @unique
+  sender       String
+  recipient    String
+  subject      String
+  receivedAt   DateTime?
+  bodyText     String
+  textUrls     Json
+  rawFilename  String
+  storagePath  String
+  targetUserId String?
+  contentHash  String            @unique
+  source       String            @default("UPLOAD")
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  attachments  EmailAttachment[]
+  urls         UrlEvidence[]
+  signals      IncidentSignal[]
+
+  @@index([targetUserId])
+  @@index([receivedAt])
+  @@index([createdAt])
+}
+
+model EmailAttachment {
+  id          Int           @id @default(autoincrement())
+  emailId     Int
+  partName    String
+  contentType String
+  isInline    Boolean       @default(false)
+  sizeBytes   Int
+  contentHash String
+  storagePath String?
+  qrPayloads  Json
+  qrSource    String        @default("NONE")
+  createdAt   DateTime      @default(now())
+  email       EmailEvidence @relation(fields: [emailId], references: [id], onDelete: Cascade)
+
+  @@index([emailId])
+}
+
+model UrlEvidence {
+  id            Int              @id @default(autoincrement())
+  emailId       Int?
+  rawUrl        String
+  redirectChain Json
+  finalUrl      String
+  verdict       String           @default("UNKNOWN")
+  confidence    Float?
+  riskReasons   Json
+  source        String           @default("MOCK")
+  modelVersion  String?
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+  email         EmailEvidence?   @relation(fields: [emailId], references: [id], onDelete: SetNull)
+  signals       IncidentSignal[]
+
+  @@index([emailId])
+  @@index([finalUrl])
+  @@index([verdict])
+  @@index([source])
+}
+
+model AuthLog {
+  id           Int              @id @default(autoincrement())
+  eventId      String           @unique
+  timestampUtc DateTime
+  userId       String
+  eventType    String
+  city         String
+  country      String
+  lat          Float
+  lon          Float
+  ip           String
+  deviceId     String
+  isFlagged    Boolean          @default(false)
+  flagType     String?
+  flagScore    Float?
+  flagSource   String           @default("NONE")
+  modelVersion String?
+  ingestedAt   DateTime         @default(now())
+  signals      IncidentSignal[]
+
+  @@index([userId, timestampUtc])
+  @@index([isFlagged])
+  @@index([eventType])
+  @@index([city])
+}
+
+model Incident {
+  id           Int                   @id @default(autoincrement())
+  incidentCode String                @unique
+  title        String
+  summary      String
+  userId       String
+  severity     String                @default("MEDIUM")
+  status       String                @default("OPEN")
+  riskScore    Int?
+  source       String                @default("MOCK")
+  analystNotes String?
+  createdAt    DateTime              @default(now())
+  updatedAt    DateTime              @updatedAt
+  signals      IncidentSignal[]
+  actions      RecommendedAction[]
+  reports      InvestigationReport[]
+
+  @@index([userId])
+  @@index([status, severity])
+  @@index([createdAt])
+}
+
+model IncidentSignal {
+  id         Int            @id @default(autoincrement())
+  incidentId Int
+  signalType String
+  emailId    Int?
+  urlId      Int?
+  authLogId  Int?
+  occurredAt DateTime
+  label      String
+  details    Json?
+  incident   Incident       @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+  email      EmailEvidence? @relation(fields: [emailId], references: [id], onDelete: SetNull)
+  url        UrlEvidence?   @relation(fields: [urlId], references: [id], onDelete: SetNull)
+  authLog    AuthLog?       @relation(fields: [authLogId], references: [id], onDelete: SetNull)
+
+  @@index([incidentId, occurredAt])
+  @@index([signalType])
+}
+
+model RecommendedAction {
+  id          Int       @id @default(autoincrement())
+  incidentId  Int
+  title       String
+  detail      String
+  priority    String    @default("MEDIUM")
+  isCompleted Boolean   @default(false)
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+  incident    Incident  @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@index([incidentId, isCompleted])
+}
+
+model InvestigationReport {
+  id               Int      @id @default(autoincrement())
+  incidentId       Int
+  executiveSummary String
+  evidenceSummary  Json
+  recommendations  Json
+  source           String   @default("MOCK")
+  generatedBy      String?
+  generatedAt      DateTime @default(now())
+  incident         Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@index([incidentId, generatedAt])
+}
+
+model MlWebhookEvent {
+  id             Int      @id @default(autoincrement())
+  eventId        String   @unique
+  eventType      String
+  signatureValid Boolean  @default(false)
+  status         String
+  payload        Json
+  receivedAt     DateTime @default(now())
+
+  @@index([eventType])
+  @@index([receivedAt])
+}
