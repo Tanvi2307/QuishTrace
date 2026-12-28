@@ -3,3 +3,8 @@ __pycache__/
 .venv/
 node_modules/
 .env
+.env.local
+.next/
+*.tsbuildinfo
+server/storage/
+server/src/generated/
