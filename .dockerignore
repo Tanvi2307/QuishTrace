@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.local
+.next/
+server/storage/
+server/src/generated/
+data/ground_truth/
+data/raw/

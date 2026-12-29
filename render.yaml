@@ -1,0 +1,56 @@
+# Render Blueprint for QuishTrace (FZ-1)
+# Deploy frontend/ on Vercel (or add a static/Next.js web service) and point
+# NEXT_PUBLIC_API_URL to https://<quishtrace-server-url>/api.
+databases:
+  - name: quishtrace-db
+    plan: free
+    databaseName: quishtrace
+    user: quishtrace
+
+services:
+  - type: web
+    name: quishtrace-server
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install && npx prisma generate && npm run typecheck
+    startCommand: npx prisma db push --skip-generate && npx --yes tsx prisma/seed.ts && npx --yes tsx src/server.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 5001
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: quishtrace-db
+          property: connectionString
+      - key: ACCESS_TOKEN_SECRET
+        generateValue: true
+      - key: ML_WEBHOOK_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://your-frontend.vercel.app
+      - key: USE_MOCK_DETECTION
+        value: "false"
+      - key: ADMIN_EMAIL
+        value: analyst@quishtrace.local
+      - key: ADMIN_PASSWORD
+        sync: false
+
+  - type: web
+    name: quishtrace-ml
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: QUISH_CORRELATION_WINDOW_HOURS
+        value: "24"
+      - key: NODE_API_URL
+        value: https://quishtrace-server.onrender.com/api
+      - key: ML_WEBHOOK_SECRET
+        sync: false
+      - key: CORS_ORIGINS
+        value: https://your-frontend.vercel.app
