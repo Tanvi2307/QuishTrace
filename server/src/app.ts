@@ -20,9 +20,21 @@ app.use(
   }),
 );
 
-const defaultOrigins = ["http://localhost:3000", "http://127.0.0.1:3000"];
+const defaultOrigins = [
+  "http://localhost:3000",
+  "http://127.0.0.1:3000",
+  "https://quish-trace.vercel.app",
+];
 const envOrigins = env.CORS_ORIGIN.split(",")
-  .map((origin) => origin.trim().replace(/\/+$/, ""))
+  .map((origin) => {
+    const trimmed = origin.trim().replace(/\/+$/, "");
+    if (!trimmed || trimmed === "*") return trimmed;
+    try {
+      return new URL(trimmed).origin;
+    } catch {
+      return trimmed;
+    }
+  })
   .filter(Boolean);
 const allowedOrigins = Array.from(new Set([...defaultOrigins, ...envOrigins]));
 
@@ -34,6 +46,7 @@ app.use(
       if (env.CORS_ORIGIN.trim() === "*" || allowedOrigins.includes(normalized)) {
         return callback(null, true);
       }
+      console.log("[CORS] Blocked origin:", normalized, "Allowed:", allowedOrigins);
       return callback(null, false);
     },
     credentials: true,
