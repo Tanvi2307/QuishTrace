@@ -54,6 +54,29 @@ export async function submitMlUrlResultController(
         })
       : null;
 
+    const existingEvent = await prisma.mlWebhookEvent.findUnique({
+      where: { eventId },
+      select: { id: true, payload: true },
+    });
+    if (existingEvent) {
+      const existingUrl = await prisma.urlEvidence.findFirst({
+        where: {
+          emailId: email?.id ?? null,
+          rawUrl: validated.rawUrl,
+          source: "ML",
+        },
+        orderBy: { id: "desc" },
+      });
+      if (existingUrl) {
+        return res.status(200).json({
+          success: true,
+          message: "Duplicate ML URL verdict ignored (already processed)",
+          data: existingUrl,
+          duplicate: true,
+        });
+      }
+    }
+
     const record = await prisma.$transaction(async (tx) => {
       await tx.mlWebhookEvent.upsert({
         where: { eventId },
@@ -106,33 +129,36 @@ export async function submitMlAuthAnomaliesController(
 
     let updatedCount = 0;
 
-    await prisma.$transaction(async (tx) => {
-      await tx.mlWebhookEvent.upsert({
-        where: { eventId },
-        update: {},
-        create: {
-          eventId,
-          eventType: "AUTH_ANOMALY_BATCH",
-          signatureValid: true,
-          status: "PROCESSED",
-          payload: { count: validated.results.length, eventId },
-        },
-      });
-
-      for (const item of validated.results) {
-        const resUpdate = await tx.authLog.updateMany({
-          where: { eventId: item.authEventId },
-          data: {
-            isFlagged: item.isFlagged,
-            flagType: item.flagType ?? null,
-            flagScore: item.flagScore ?? null,
-            flagSource: "ML",
-            modelVersion: item.modelVersion ?? "external-ml",
+    await prisma.$transaction(
+      async (tx) => {
+        await tx.mlWebhookEvent.upsert({
+          where: { eventId },
+          update: {},
+          create: {
+            eventId,
+            eventType: "AUTH_ANOMALY_BATCH",
+            signatureValid: true,
+            status: "PROCESSED",
+            payload: { count: validated.results.length, eventId },
           },
         });
-        updatedCount += resUpdate.count;
-      }
-    });
+
+        for (const item of validated.results) {
+          const resUpdate = await tx.authLog.updateMany({
+            where: { eventId: item.authEventId },
+            data: {
+              isFlagged: item.isFlagged,
+              flagType: item.flagType ?? null,
+              flagScore: item.flagScore ?? null,
+              flagSource: "ML",
+              modelVersion: item.modelVersion ?? "external-ml",
+            },
+          });
+          updatedCount += resUpdate.count;
+        }
+      },
+      { maxWait: 10000, timeout: 60000 },
+    );
 
     return res.status(200).json({
       success: true,
@@ -156,10 +182,22 @@ export async function submitMlIncidentController(
         ? req.body.eventId.trim()
         : generateEventId();
 
-    await prisma.mlWebhookEvent.upsert({
+    // Idempotent check: skip duplicate ML webhook processing for same eventId
+    const existingEvent = await prisma.mlWebhookEvent.findUnique({
       where: { eventId },
-      update: {},
-      create: {
+      select: { id: true, payload: true },
+    });
+    if (existingEvent) {
+      return res.status(200).json({
+        success: true,
+        message: "Duplicate ML incident webhook ignored (already processed)",
+        data: existingEvent.payload,
+        duplicate: true,
+      });
+    }
+
+    await prisma.mlWebhookEvent.create({
+      data: {
         eventId,
         eventType: "CORRELATED_INCIDENT",
         signatureValid: true,
