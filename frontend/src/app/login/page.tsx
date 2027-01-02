@@ -1,16 +1,24 @@
 "use client";
 
-import React, { useState } from "react";
-import { useRouter } from "next/navigation";
-import { Shield, Loader2, ArrowRight, Lock } from "lucide-react";
+import React, { Suspense, useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import Link from "next/link";
+import { Shield, Loader2, ArrowRight, Lock, ArrowLeft } from "lucide-react";
 import { authApi, extractErrorMessage } from "../../services/api";
 import { useAuth } from "../../context/AuthContext";
 
-export default function LoginPage() {
+function LoginFormContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const { login } = useAuth();
 
-  const [mode, setMode] = useState<"login" | "register">("login");
+  const initialMode =
+    searchParams.get("mode") === "register" ? "register" : "login";
+  const [mode, setMode] = useState<"login" | "register">(initialMode);
+
+  useEffect(() => {
+    setMode(searchParams.get("mode") === "register" ? "register" : "login");
+  }, [searchParams]);
   const [fullname, setFullname] = useState("");
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
@@ -46,7 +54,7 @@ export default function LoginPage() {
     <div className="min-h-screen bg-[#f7f8fa] flex flex-col lg:flex-row">
       {/* Left Brand Panel */}
       <div className="hidden lg:flex lg:w-1/2 bg-slate-900 text-white p-12 flex-col justify-between">
-        <div className="flex items-center gap-3">
+        <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition">
           <div className="w-10 h-10 rounded-xl bg-teal-600 flex items-center justify-center">
             <Shield className="w-5 h-5" />
           </div>
@@ -54,7 +62,7 @@ export default function LoginPage() {
             <p className="text-base font-semibold">QuishTrace (FZ-1)</p>
             <p className="text-xs text-slate-400">Security Incident Platform</p>
           </div>
-        </div>
+        </Link>
 
         <div className="max-w-md space-y-5">
           <h1 className="text-3xl font-semibold tracking-tight leading-tight">
@@ -191,7 +199,7 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <div className="mt-6 pt-5 border-t border-slate-100 text-center">
+          <div className="mt-6 pt-5 border-t border-slate-100 flex flex-col items-center gap-2.5 text-center">
             <button
               type="button"
               onClick={() => {
@@ -204,9 +212,30 @@ export default function LoginPage() {
                 ? "Need an analyst account? Register here"
                 : "Already have an account? Sign in"}
             </button>
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Back to home
+            </Link>
           </div>
         </div>
       </div>
     </div>
+  );
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-[#f7f8fa] flex items-center justify-center text-slate-500 text-sm">
+          <Loader2 className="w-5 h-5 animate-spin text-teal-700 mr-2" />
+          Loading…
+        </div>
+      }
+    >
+      <LoginFormContent />
+    </Suspense>
   );
 }
