@@ -1,13 +1,6 @@
 import axios from "axios";
 
-function normalizeApiBaseUrl(rawUrl: string): string {
-  const cleaned = rawUrl.trim().replace(/\/+$/, "");
-  return cleaned.endsWith("/api") ? cleaned : `${cleaned}/api`;
-}
-
-export const API_BASE_URL = normalizeApiBaseUrl(
-  process.env.NEXT_PUBLIC_API_URL || "https://quishtrace.onrender.com/api",
-);
+export const API_BASE_URL = "https://quishtrace.onrender.com/api";
 
 const TOKEN_KEY = "quishtrace_token";
 
