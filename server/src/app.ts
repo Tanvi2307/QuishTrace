@@ -40,13 +40,19 @@ const envOrigins = env.CORS_ORIGIN.split(",")
   })
   .filter(Boolean);
 const allowedOrigins = Array.from(new Set([...defaultOrigins, ...envOrigins]));
+const vercelPreviewRegex =
+  /^https:\/\/quish-trace(-[a-z0-9-]+)?\.vercel\.app$/i;
 
 app.use(
   cors({
     origin: (origin, callback) => {
       if (!origin) return callback(null, true);
       const normalized = origin.replace(/\/+$/, "");
-      if (env.CORS_ORIGIN.trim() === "*" || allowedOrigins.includes(normalized)) {
+      if (
+        env.CORS_ORIGIN.trim() === "*" ||
+        allowedOrigins.includes(normalized) ||
+        vercelPreviewRegex.test(normalized)
+      ) {
         return callback(null, true);
       }
       console.log("[CORS] Blocked origin:", normalized, "Allowed:", allowedOrigins);
