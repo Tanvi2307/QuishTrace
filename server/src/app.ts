@@ -14,6 +14,9 @@ import type { AuthRequest } from "./schemas/auth.schema";
 
 const app = express();
 
+// Required behind Render/Cloudflare reverse proxy so express-rate-limit reads client IPs accurately
+app.set("trust proxy", 1);
+
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: "cross-origin" },
